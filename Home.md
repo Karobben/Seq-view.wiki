@@ -18,6 +18,6 @@ the fastq file could be printed with the Seq and Scores. The scores are replaced
 
 on the other hand, you can View the result with scores or sequences only. that's means, the general scores of the whole file are easy to Know. With the Sequences only result, it is very easy to find the adaptor on the Seq or not.
  <p align="center">
- <img src="https://github.com/Karobben/Seq-vew/blob/master/Examples/Seq-8.png" width="250" title="hover text"> <img src="https://github.com/Karobben/Seq-vew/blob/master/Examples/Seq-6.png" width="250" title="hover text">
-<img src="https://github.com/Karobben/Seq-vew/blob/master/Examples/Seq-7.png" width="250" title="hover text">
+ <img src="https://github.com/Karobben/Seq-vew/blob/master/Examples/Seq-8.png" width="350" high ="350" title="hover text"> <img src="https://github.com/Karobben/Seq-vew/blob/master/Examples/Seq-6.png" width="350" high ="350" title="hover text">
+<img src="https://github.com/Karobben/Seq-vew/blob/master/Examples/Seq-7.png" width="350" high ="350" title="hover text">
 </p>
